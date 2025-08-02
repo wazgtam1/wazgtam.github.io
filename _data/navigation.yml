@@ -21,5 +21,41 @@ main:
   - title: "Lab"
     url: /lab/
 
+  - title: "Graduates"
+    url: /graduates/
+
+  - title: "中文"
+    url: /zh/
+
+# Chinese navigation
+main_zh:
+  - title: "学术论文"
+    url: /zh/publications/
+
+  - title: "研究项目"
+    url: /zh/project/
+
+  - title: "学术著作"
+    url: /zh/books/
+
+  - title: "学术报告"
+    url: /zh/talks/    
+
+  - title: "教学工作"
+    url: /zh/teaching/    
+   
+  - title: "学术服务"
+    url: /zh/services/
+    
+  - title: "实验室"
+    url: /zh/lab/
+
+  - title: "研究生"
+    url: /zh/graduates/
+
+  - title: "English"
+    url: /
+
+
   # - title: "Group"
   #   url: /people/
